@@ -1,0 +1,3 @@
+raw event buckets: [(('north', 0), 270), (('north', 60), 70)]
+raw arrival buckets: [(('north', 0), 120), (('north', 60), 220)]
+deduplicated: [(('north', 0), 150), (('north', 60), 70)]
