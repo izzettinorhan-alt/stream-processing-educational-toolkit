@@ -1,0 +1,6 @@
+blocked: [] 5999
+initial: [Result(key='north', start=0, total=55, revision=1)] 9999
+resumed: (True, [Result(key='north', start=0, total=60, revision=2)])
+cleanup: [] 12999 False
+too late: (False, [])
+groups 0..7 at p=3: [0, 0, 0, 1, 1, 1, 2, 2]

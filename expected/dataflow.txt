@@ -1,0 +1,7 @@
+update: (('north', 0), 120)
+update: (('north', 60), 70)
+update: (('north', 0), 150)
+update: None
+unsharded load: [10, 0, 90, 0]
+8-shard load: [25, 25, 25, 25]
+merged totals: [(('north', 0), 90), (('south', 0), 10)]

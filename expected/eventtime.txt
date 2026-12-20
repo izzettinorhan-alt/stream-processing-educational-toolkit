@@ -1,0 +1,8 @@
+delays (transport, queue, total): (30, 12, 42)
+A at 1: (False, None)
+B at 2: (False, 30)
+A at 10: (False, 30)
+tick at 12: 120 ('A',)
+B resumes at 13: (True, 120)
+A at 14: (False, 120)
+B catches up at 15: (False, 130)

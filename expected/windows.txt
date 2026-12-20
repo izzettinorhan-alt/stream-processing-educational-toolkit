@@ -1,0 +1,9 @@
+membership at 45: (0, 30)
+sessions before: [(('north', 10, 20), 20), (('north', 30, 40), 40)]
+sessions after: [(('north', 10, 40), 70)]
+session changes: [(('north', 10, 20), None), (('north', 30, 40), None), (('north', 10, 40), 70)]
+observe: ('accepted', None)
+frontier 60: [Update(key=('north', 0), revision=1, value=20)]
+late within grace: ('revision', Update(key=('north', 0), revision=2, value=60))
+frontier 80: []
+after expiry: ('expired', None)

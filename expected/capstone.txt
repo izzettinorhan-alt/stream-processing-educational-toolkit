@@ -1,0 +1,5 @@
+clean: {'position': 9, 'frontier': 23, 'final': [('north', 0, 55), ('north', 10, 7), ('south', 0, 9), ('south', 10, 6)], 'pending': [], 'statuses': [('accepted', 5), ('duplicate', 1), ('frontier', 2), ('late', 1)]}
+recovered 2 before True
+recovered 2 after True
+recovered 5 before True
+recovered 5 after True

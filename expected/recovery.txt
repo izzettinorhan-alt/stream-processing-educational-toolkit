@@ -1,0 +1,6 @@
+verified restart: 330
+before commit failure: (0, 0, 0)
+retry: accepted
+lost acknowledgement: (2, 2, 30)
+replay: replayed
+final: (2, 2, 30)

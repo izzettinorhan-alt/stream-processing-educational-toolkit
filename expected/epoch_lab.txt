@@ -1,0 +1,4 @@
+prepared only: (0, 0, 0) []
+decision durable, output pending: (1, 1, 20) []
+recovery publishes: (1, 1, 20) [(1, 20)]
+published and recovered: (2, 2, 55) [(1, 20), (2, 55)]

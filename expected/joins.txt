@@ -1,0 +1,4 @@
+latest: ('energy-1', 'south') temporal: ('energy-1', 'north')
+pairs: [('energy-1', 'repair-1'), ('energy-1', 'repair-2')]
+left at frontier 15: 1
+left at frontier 16: 0

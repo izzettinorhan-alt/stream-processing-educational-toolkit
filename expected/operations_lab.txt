@@ -1,0 +1,10 @@
+1 Step(arrived=5, admitted=5, drained=0, source_wait=0, buffer=5, delivered=0)
+2 Step(arrived=5, admitted=3, drained=2, source_wait=2, buffer=6, delivered=2)
+3 Step(arrived=5, admitted=2, drained=2, source_wait=5, buffer=6, delivered=4)
+4 Step(arrived=0, admitted=5, drained=5, source_wait=0, buffer=6, delivered=9)
+5 Step(arrived=0, admitted=0, drained=5, source_wait=0, buffer=1, delivered=14)
+6 Step(arrived=0, admitted=0, drained=1, source_wait=0, buffer=0, delivered=15)
+catchup ticks: 9
+balances: {'north': 40} {'north': 40}
+missing, excess: (Counter({Fact(id='e2', key='north', amount=20): 1}), Counter({Fact(id='e1', key='north', amount=20): 1}))
+counter reset: None

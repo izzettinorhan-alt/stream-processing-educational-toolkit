@@ -1,0 +1,7 @@
+watermark 20: [Alarm(key='pump-B', deadline=20)]
+watermark 25: [Alarm(key='pump-A', deadline=25)]
+late observation: False
+buffer: []
+release at 12: [('e1', 'west')]
+late correction accepted: False
+release at 20: [] [('e2', 'south')]

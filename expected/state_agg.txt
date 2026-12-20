@@ -1,0 +1,9 @@
+merged count, sum: 3 120
+exact mean, population variance: 40 3800/3
+naive, fsum: 0.0 1.0
+seq 1: accepted
+seq 3: gap
+seq 2: accepted
+seq 3 retry: accepted
+old generation: stale_generation
+new state: DeviceState(generation=2, last_sequence=0, status='off')

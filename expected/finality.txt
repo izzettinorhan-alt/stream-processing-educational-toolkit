@@ -1,0 +1,7 @@
+2 (True, [])
+10 (True, [])
+8 (True, [])
+13 (True, [(('north', 0), 55)])
+9 (False, [])
+committed recovery: (7, {'north': 55}, [('north', 20), ('north', 55)])
+uncommitted candidate excluded: True
